@@ -189,7 +189,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ─── Enhanced Nav Active State ────────────────────────────────────
   function updateNavUnderlines() {
-    const sections = ['about', 'experience', 'projects', 'contact'];
+    const sections = ['projects', 'about', 'experience', 'contact'];
     const navLinks = document.querySelectorAll('.nav-link-enhanced');
 
     let currentSection = '';

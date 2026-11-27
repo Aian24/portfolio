@@ -62,6 +62,8 @@ TECHNICAL SKILLS:
 - Systems: POS Systems, Computer Troubleshooting
 
 PROJECTS:
+- ReLaunch (relaunch.us): Digital marketing, websites, AI search visibility, and custom software agency platform for small businesses
+- AZ Rental Guy (azrentalguy.com): Heavy equipment and trailer rental platform for Phoenix & Maricopa County with upfront rates and 48-hour reservation holds
 - LC Lopez Resources Website: Comprehensive website for managing daily collections from tenants, integrated with Sunmi V2S POS
 - Acknowledge Report Receipt System: Web-based system for managing and generating temporary acknowledge report receipts
 - Shoe Name Picker System: Specialized web app to manage and organize shoe names
@@ -396,7 +398,7 @@ function generateFallbackResponse(userMessage) {
 
   // Projects questions
   if (message.includes('project') || message.includes('built') || message.includes('created') || message.includes('developed') || message.includes('portfolio')) {
-    return "Mark has built several projects including LC Lopez Resources website (with POS integration), Acknowledge Report Receipt System, Shoe Name Picker System, Barcode Scanner App, and worked on TabulateCRM frontend. Would you like details on any specific project?";
+    return "Mark has built several projects including ReLaunch (relaunch.us), AZ Rental Guy (azrentalguy.com), LC Lopez Resources website (with POS integration), Rusty Lopez Concession, Acknowledge Report Receipt System, Shoe Name Picker System, Barcode Scanner App, and worked on TabulateCRM frontend. Would you like details on any specific project?";
   }
 
   // Education questions

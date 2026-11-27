@@ -34,7 +34,7 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 
 // Active navigation highlighting
 function updateActiveNav() {
-  const sections = ['about', 'experience', 'projects', 'contact'];
+  const sections = ['projects', 'about', 'experience', 'contact'];
   const navLinks = document.querySelectorAll('.nav-link');
   
   let currentSection = '';
@@ -98,7 +98,7 @@ const observer = new IntersectionObserver((entries) => {
 // Observe sections and cards
 document.addEventListener('DOMContentLoaded', () => {
   const sections = document.querySelectorAll('section > div');
-  const cards = document.querySelectorAll('#projects > div > div > div, #experience > div > div > div');
+  const cards = document.querySelectorAll('#experience > div > div > div');
   
   sections.forEach(section => {
     section.style.opacity = '0';
